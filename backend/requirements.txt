@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pandas
+openpyxl
+pdfplumber
+pypdfium2
+pillow
+pytesseract
+fpdf2
+python-multipart

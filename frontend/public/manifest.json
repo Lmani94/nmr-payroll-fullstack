@@ -1,0 +1,15 @@
+{
+  "short_name": "NMR Payroll",
+  "name": "NMR Project Costing & Payslip Suite",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1e1b4b",
+  "theme_color": "#1d4ed8",
+  "display": "standalone"
+}
